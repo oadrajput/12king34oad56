@@ -1,86 +1,292 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Not Found</title>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,sans-serif}
-body{background:#0f121d;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;color:#fff;overflow:hidden;position:relative}
-body::before{content:'';position:absolute;width:600px;height:600px;background:radial-gradient(circle,rgba(11,116,255,0.15) 0%,transparent 70%);top:-200px;left:-100px;animation:float 6s ease-in-out infinite}
-body::after{content:'';position:absolute;width:500px;height:500px;background:radial-gradient(circle,rgba(168,85,247,0.12) 0%,transparent 70%);bottom:-150px;right:-100px;animation:float 8s ease-in-out infinite reverse}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)}}
-.container{max-width:440px;width:100%;text-align:center;position:relative;z-index:1}
-.icon-wrap{width:120px;height:120px;margin:0 auto 24px;background:#1e2333;border-radius:30px;display:grid;place-items:center;position:relative;border:1px solid #2a3147;animation:bounce 2s ease-in-out infinite}
-@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-.icon-wrap i{font-size:48px;color:#7a829e}
-.icon-wrap::after{content:'';position:absolute;width:100%;height:100%;border-radius:30px;background:linear-gradient(135deg,rgba(11,116,255,0.1),transparent);top:0;left:0}
-.badge{display:inline-flex;align-items:center;gap:6px;background:rgba(239,68,68,0.12);border:1px solid rgba(239,68,68,0.2);color:#f87171;padding:6px 14px;border-radius:50px;font-size:12px;font-weight:600;margin-bottom:18px}
-h1{font-size:32px;font-weight:800;line-height:1.2;margin-bottom:12px}
-h1 span{color:#7a829e}
-p{color:#7a829e;font-size:15px;line-height:1.6;margin-bottom:28px}
-.search-box{display:flex;align-items:center;background:#1e2333;border:1px solid #2a3147;border-radius:50px;padding:0 6px 0 18px;height:52px;margin-bottom:20px;transition:0.2s}
-.search-box:focus-within{border-color:#0b74ff;box-shadow:0 0 0 3px rgba(11,116,255,0.15)}
-.search-box input{flex:1;background:transparent;border:none;outline:none;color:#fff;font-size:15px}
-.search-box button{width:40px;height:40px;border-radius:50%;border:none;background:#0b74ff;color:#fff;cursor:pointer;display:grid;place-items:center}
-.tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:28px}
-.tag{padding:8px 14px;background:#1e2333;border:1px solid #2a3147;border-radius:50px;font-size:13px;color:#a0a8c0;cursor:pointer;transition:0.2s}
-.tag:hover{background:#2a3147;color:#fff;border-color:#3a4460}
-.actions{display:flex;gap:12px;justify-content:center}
-.btn{padding:12px 22px;border-radius:50px;font-size:14px;font-weight:600;border:none;cursor:pointer;display:flex;align-items:center;gap:8px;transition:0.2s}
-.btn-primary{background:#0b74ff;color:#fff}
-.btn-primary:hover{background:#095fd1;transform:translateY(-1px)}
-.btn-secondary{background:#1e2333;color:#a0a8c0;border:1px solid #2a3147}
-.btn-secondary:hover{background:#2a3147;color:#fff}
-.code{margin-top:30px;padding:12px;background:#1e2333;border-radius:12px;border:1px dashed #2a3147;font-family:monospace;font-size:12px;color:#6b7590}
-.code span{color:#0b74ff}
-</style>
-</head>
-<body>
+<!DOCTYPE html><html lang="en">
+<!-- Mirrored from play2048.co/ by HTTrack Website Copier/3.x [XR&CO'2017], Mon, 08 Jan 2024 09:57:53 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head><meta charset="utf-8"/>
+<script>var _ez_ab_test = 'mod52-c'</script>
+<script>var __ezHttpConsent={setByCat:function(src,tagType,attributes,category,force){var setScript=function(){if(force||window.ezTcfConsent[category]){var scriptElement=document.createElement(tagType);scriptElement.src=src;attributes.forEach(function(attr){for(var key in attr){if(attr.hasOwnProperty(key)){scriptElement.setAttribute(key,attr[key]);}}});var firstScript=document.getElementsByTagName(tagType)[0];firstScript.parentNode.insertBefore(scriptElement,firstScript);}};if(force||(window.ezTcfConsent&&window.ezTcfConsent.loaded)){setScript();}else if(typeof getEzConsentData==="function"){getEzConsentData().then(function(ezTcfConsent){if(ezTcfConsent&&ezTcfConsent.loaded){setScript();}else{console.error("cannot get ez consent data");force=true;setScript();}});}else{force=true;setScript();console.error("getEzConsentData is not a function");}},};</script>
+<script>var ezTcfConsent=window.ezTcfConsent?window.ezTcfConsent:{loaded:false,store_info:false,develop_and_improve_services:false,measure_ad_performance:false,measure_content_performance:false,select_basic_ads:false,create_ad_profile:false,select_personalized_ads:false,create_content_profile:false,select_personalized_content:false,understand_audiences:false,use_limited_data_to_select_content:false,};function getEzConsentData(){return new Promise(function(resolve){document.addEventListener("ezConsentEvent",function(event){var ezTcfConsent=event.detail.ezTcfConsent;resolve(ezTcfConsent);});});}</script>
+<script>function _setEzCookies(ezConsentData){var cookies=[{name:"ezoadgid_218709",value:"-1; Path=/; Domain=play2048.co; Expires=Mon, 08 Jan 2024 10:27:50 UTC",tcfCategory:"understand_audiences",isEzoic:"true",},{name:"ezoref_218709",value:"; Path=/; Domain=play2048.co; Expires=Mon, 08 Jan 2024 11:57:50 UTC",tcfCategory:"understand_audiences",isEzoic:"true",},{name:"ezosuibasgeneris-1",value:"20b90a02-2dd3-4b66-7600-4436a569b962; Path=/; Domain=play2048.co; Expires=Tue, 07 Jan 2025 09:57:50 UTC; Secure; SameSite=None",tcfCategory:"understand_audiences",isEzoic:"true",},{name:"ezoab_218709",value:"mod52-c; Path=/; Domain=play2048.co; Expires=Mon, 08 Jan 2024 11:57:50 UTC",tcfCategory:"store_info",isEzoic:"true",},{name:"active_template::218709",value:"pub_site.1704707870; Path=/; Domain=play2048.co; Expires=Wed, 10 Jan 2024 09:57:50 UTC",tcfCategory:"store_info",isEzoic:"true",},{name:"ezopvc_218709",value:"1; Path=/; Domain=play2048.co; Expires=Mon, 08 Jan 2024 10:27:50 UTC",tcfCategory:"understand_audiences",isEzoic:"true",},{name:"lp_218709",value:"https://play2048.co/; Path=/; Domain=play2048.co; Expires=Mon, 08 Jan 2024 10:27:50 UTC",tcfCategory:"store_info",isEzoic:"true",},{name:"ezovuuidtime_218709",value:"1704707870; Path=/; Domain=play2048.co; Expires=Wed, 10 Jan 2024 09:57:50 UTC",tcfCategory:"understand_audiences",isEzoic:"true",},{name:"ezovuuid_218709",value:"570d78d0-fc8d-48f3-6d59-cc36f71a247d; Path=/; Domain=play2048.co; Expires=Mon, 08 Jan 2024 10:27:50 UTC",tcfCategory:"understand_audiences",isEzoic:"true",}];for(var i=0;i<cookies.length;i++){var cookie=cookies[i];if(ezConsentData&&ezConsentData.loaded&&ezConsentData[cookie.tcfCategory]){document.cookie=cookie.name+"="+cookie.value;}}}
+if(window.ezTcfConsent&&window.ezTcfConsent.loaded){_setEzCookies(window.ezTcfConsent);}else if(typeof getEzConsentData==="function"){getEzConsentData().then(function(ezTcfConsent){if(ezTcfConsent&&ezTcfConsent.loaded){_setEzCookies(window.ezTcfConsent);}else{console.error("cannot get ez consent data");_setEzCookies(window.ezTcfConsent);}});}else{console.error("getEzConsentData is not a function");_setEzCookies(window.ezTcfConsent);}</script>
+<script data-ezscrex='false' data-cfasync='false' data-pagespeed-no-defer>var __ez=__ez||{};__ez.stms=Date.now();__ez.evt={};__ez.script={};__ez.ck=__ez.ck||{};__ez.template={};__ez.template.isOrig=true;__ez.queue=function(){var e=0,i=0,t=[],n=!1,o=[],r=[],s=!0,a=function(e,i,n,o,r,s,a){var l=arguments.length>7&&void 0!==arguments[7]?arguments[7]:window,d=this;this.name=e,this.funcName=i,this.parameters=null===n?null:p(n)?n:[n],this.isBlock=o,this.blockedBy=r,this.deleteWhenComplete=s,this.isError=!1,this.isComplete=!1,this.isInitialized=!1,this.proceedIfError=a,this.fWindow=l,this.isTimeDelay=!1,this.process=function(){f("... func = "+e),d.isInitialized=!0,d.isComplete=!0,f("... func.apply: "+e);var i=d.funcName.split("."),n=null,o=this.fWindow||window;i.length>3||(n=3===i.length?o[i[0]][i[1]][i[2]]:2===i.length?o[i[0]][i[1]]:o[d.funcName]),null!=n&&n.apply(null,this.parameters),!0===d.deleteWhenComplete&&delete t[e],!0===d.isBlock&&(f("----- F'D: "+d.name),u())}},l=function(e,i,t,n,o,r,s){var a=arguments.length>7&&void 0!==arguments[7]?arguments[7]:window,l=this;this.name=e,this.path=i,this.async=o,this.defer=r,this.isBlock=t,this.blockedBy=n,this.isInitialized=!1,this.isError=!1,this.isComplete=!1,this.proceedIfError=s,this.fWindow=a,this.isTimeDelay=!1,this.isPath=function(e){return"/"===e[0]&&"/"!==e[1]},this.getSrc=function(e){return void 0!==window.__ezScriptHost&&this.isPath(e)&&"banger.js"!==this.name?window.__ezScriptHost+e:e},this.process=function(){l.isInitialized=!0,f("... file = "+e);var i=this.fWindow?this.fWindow.document:document,t=i.createElement("script");t.src=this.getSrc(this.path),!0===o?t.async=!0:!0===r&&(t.defer=!0),t.onerror=function(){var e={url:window.location.href,name:l.name,path:l.path,user_agent:window.navigator.userAgent};"undefined"!=typeof _ezaq&&(e.pageview_id=_ezaq.page_view_id);var i=encodeURIComponent(JSON.stringify(e)),t=new XMLHttpRequest;t.open("GET.html","//g.ezoic.net/ezqlog?d="+i,!0),t.send(),f("----- ERR'D: "+l.name),l.isError=!0,!0===l.isBlock&&u()},t.onreadystatechange=t.onload=function(){var e=t.readyState;f("----- F'D: "+l.name),e&&!/loaded|complete/.test(e)||(l.isComplete=!0,!0===l.isBlock&&u())},i.getElementsByTagName("head")[0].appendChild(t)}},d=function(e,i){this.name=e,this.path="",this.async=!1,this.defer=!1,this.isBlock=!1,this.blockedBy=[],this.isInitialized=!0,this.isError=!1,this.isComplete=i,this.proceedIfError=!1,this.isTimeDelay=!1,this.process=function(){}};function c(e){!0!==h(e)&&0!=s&&e.process()}function h(e){if(!0===e.isTimeDelay&&!1===n)return f(e.name+" blocked = TIME DELAY!"),!0;if(p(e.blockedBy))for(var i=0;i<e.blockedBy.length;i++){var o=e.blockedBy[i];if(!1===t.hasOwnProperty(o))return f(e.name+" blocked = "+o),!0;if(!0===e.proceedIfError&&!0===t[o].isError)return!1;if(!1===t[o].isComplete)return f(e.name+" blocked = "+o),!0}return!1}function f(e){var i=window.location.href,t=new RegExp("[?&]ezq=([^&#]*)","i").exec(i);"1"===(t?t[1]:null)&&console.debug(e)}function u(){++e>200||(f("let's go"),m(o),m(r))}function m(e){for(var i in e)if(!1!==e.hasOwnProperty(i)){var t=e[i];!0===t.isComplete||h(t)||!0===t.isInitialized||!0===t.isError?!0===t.isError?f(t.name+": error"):!0===t.isComplete?f(t.name+": complete already"):!0===t.isInitialized&&f(t.name+": initialized already"):t.process()}}function p(e){return"[object Array]"==Object.prototype.toString.call(e)}return window.addEventListener("load",(function(){setTimeout((function(){n=!0,f("TDELAY -----"),u()}),5e3)}),!1),{addFile:function(e,i,n,s,a,d,h,f,u){var m=new l(e,i,n,s,a,d,h,u);!0===f?o[e]=m:r[e]=m,t[e]=m,c(m)},addDelayFile:function(e,i){var n=new l(e,i,!1,[],!1,!1,!0);n.isTimeDelay=!0,f(e+" ...  FILE! TDELAY"),r[e]=n,t[e]=n,c(n)},addFunc:function(e,n,s,l,d,h,f,u,m,p){!0===h&&(e=e+"_"+i++);var w=new a(e,n,s,l,d,f,u,p);!0===m?o[e]=w:r[e]=w,t[e]=w,c(w)},addDelayFunc:function(e,i,n){var o=new a(e,i,n,!1,[],!0,!0);o.isTimeDelay=!0,f(e+" ...  FUNCTION! TDELAY"),r[e]=o,t[e]=o,c(o)},items:t,processAll:u,setallowLoad:function(e){s=e},markLoaded:function(e){if(e&&0!==e.length){if(e in t){var i=t[e];!0===i.isComplete?f(i.name+" "+e+": error loaded duplicate"):(i.isComplete=!0,i.isInitialized=!0)}else t[e]=new d(e,!0);f("markLoaded dummyfile: "+t[e].name)}},logWhatsBlocked:function(){for(var e in t)!1!==t.hasOwnProperty(e)&&h(t[e])}}}();__ez.evt.add=function(e,t,n){e.addEventListener?e.addEventListener(t,n,!1):e.attachEvent?e.attachEvent("on"+t,n):e["on"+t]=n()},__ez.evt.remove=function(e,t,n){e.removeEventListener?e.removeEventListener(t,n,!1):e.detachEvent?e.detachEvent("on"+t,n):delete e["on"+t]};__ez.script.add=function(e){var t=document.createElement("script");t.src=e,t.async=!0,t.type="text/javascript",document.getElementsByTagName("head")[0].appendChild(t)};__ez.dot={};__ez.queue.addFile('detroitchicago/boise.js', 'detroitchicago/boise6bb8.js', true, [], true, false, true, false);__ez.queue.addFile('parsonsmaize/abilene.js', 'parsonsmaize/abilene93cb.js', true, [], true, false, true, false);</script>
+<script data-ezscrex="false" type="text/javascript" data-cfasync="false">window._ezaq = Object.assign({}, typeof window._ezaq !== "undefined" ? window._ezaq : {}, {"ad_cache_level":0,"domain_id":218709,"ezcache_level":2,"ezcache_skip_code":0,"has_bad_image":0,"has_bad_words":0,"is_sitespeed":0,"lt_cache_level":0,"page_view_id":"1c59d005-4d7e-45c4-5a26-6cf4573c80b1","response_size_orig":11558,"response_time_orig":1,"template_id":5,"url":"https://play2048.co/","visit_uuid":"570d78d0-fc8d-48f3-6d59-cc36f71a247d","word_count":0,"worst_bad_word_level":0});__ez.queue.markLoaded('ezaqBaseReady');</script>
+<script data-ezscrex='false' data-cfasync='false' data-pagespeed-no-defer>__ez.queue.addFile('parsonsmaize/mulvane.js', 'parsonsmaize/mulvane0936.js', true, ['/parsonsmaize/abilene.js'], true, false, true, false);__ez.queue.addFile('parsonsmaize/olathe.js', 'parsonsmaize/olathe6d74.js', false, ['/parsonsmaize/abilene.js','/parsonsmaize/mulvane.js'], true, false, true, false);__ez.queue.addFile('porpoiseant/et.js', 'porpoiseant/et6bb8.js', false, [], true, false, true, false);!function(){var e;__ez.vep=(e=[],{Add:function(i,t){__ez.dot.isDefined(i)&&__ez.dot.isValid(t)&&e.push({type:"video",video_impression_id:i,domain_id:__ez.dot.getDID(),t_epoch:__ez.dot.getEpoch(0),data:__ez.dot.dataToStr(t)})},Fire:function(){if(void 0===document.visibilityState||"prerender"!==document.visibilityState){if(__ez.dot.isDefined(e)&&e.length>0)for(;e.length>0;){var i=5;i>e.length&&(i=e.length);var t=e.splice(0,i),o=__ez.dot.getURL("detroitchicago/grapefruit.html")+"?orig="+(!0===__ez.template.isOrig?1:0)+"&v="+btoa(JSON.stringify(t));__ez.dot.Fire(o)}e=[]}}})}();</script><script data-ezscrex='false' data-cfasync='false' data-pagespeed-no-defer>__ez.queue.addFile('detroitchicago/wichita.js', 'detroitchicago/wichita4e24.js', false, ['/parsonsmaize/abilene.js'], true, false, true, false);__ez.queue.addFile('detroitchicago/raleigh.js', 'detroitchicago/raleigh3f03.js', false, ['/parsonsmaize/abilene.js'], true, false, true, false);__ez.queue.addFile('detroitchicago/vista.js', 'detroitchicago/vista6cbb.js', false, ['/parsonsmaize/abilene.js'], true, false, true, false);__ez.queue.addFile('detroitchicago/tampa.js', 'detroitchicago/tampa0936.js', false, ['/parsonsmaize/abilene.js'], true, false, true, false);</script><base />
+    
+    <title>2048</title>
 
-<div class="container">
-  <div class="icon-wrap"><i class="fa-solid fa-magnifying-glass"></i></div>
-  
-  <div class="badge"><i class="fa-solid fa-circle-exclamation"></i> No Results Found</div>
-  
-  <h1>Oops! <span>We couldn't find that.</span></h1>
-  <p id="msg">The keyword you searched for doesn't exist in our <span style="color:#c2c9dd">Try again not find website</span> database. Try another keyword.</p>
-  
- 
-  
+    <meta name="description" content="Join the numbers and get to the 2048 tile!"/>
 
+    <script>
+      if (
+        typeof window !== undefined &&
+        typeof window.location !== undefined &&
+        window.location.hostname === "gabrielecirulli.github.io"
+      ) {
+        if (typeof window.location.replace === "function") {
+          window.location.replace("index.html");
+        } else {
+          window.location = "index.html";
+        }
+      }
+    </script>
 
- 
+    <script async="" src="../external.html?link=https://www.googletagmanager.com/gtag/js?id=UA-42620757-2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
 
-  <div class="code" id="queryCode">oadRajput: <span id="queryText">null</span></div>
-</div>
+      gtag("config", "UA-42620757-2");
+    </script>
 
-<script>
-// URL se query nikalo
-const params = new URLSearchParams(location.search);
-let query = params.get('q') || params.get('search') || location.search.replace('?','') || "unknown";
-query = decodeURIComponent(query);
+    <link rel="preload" as="script" href="dist/index.js"/>
+    <link rel="preload" href="style/fonts/ClearSans-Regular-webfont.woff" as="font" type="font/woff"/>
+    <link rel="preload" href="style/fonts/ClearSans-Bold-webfont.woff" as="font" type="font/woff"/>
 
-document.getElementById('queryText').textContent = query || "empty";
-if(query && query !== "unknown" && query !== "empty"){
-  document.getElementById('msg').innerHTML = `No result for "<b style="color:#fff">${query}</b>" in links.txt. Try these suggestions below.`;
-}
+    <link href="style/fonts/clear-sans.css" rel="stylesheet" type="text/css"/>
+    <link href="style/main.css" rel="stylesheet" type="text/css"/>
 
-function doSearch(){
-  let v = document.getElementById('q').value.trim();
-  if(!v) return;
-  location.href = "/?q=" + encodeURIComponent(v);
-}
+    <link rel="shortcut icon" href="favicon.ico"/>
+    <link rel="apple-touch-icon" href="meta/apple-touch-icon.png"/>
+    <link rel="apple-touch-startup-image" href="meta/apple-touch-startup-image-640x1096.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2)"/>
+    <!-- iPhone 5+ -->
+    <link rel="apple-touch-startup-image" href="meta/apple-touch-startup-image-640x920.png" media="(device-width: 320px) and (device-height: 480px) and (-webkit-device-pixel-ratio: 2)"/>
+    <!-- iPhone, retina -->
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+    <meta name="apple-mobile-web-app-status-bar-style" content="black"/>
 
-function searchTag(tag){
-  location.href = "/?q=" + encodeURIComponent(tag);
-}
+    <meta name="HandheldFriendly" content="True"/>
+    <meta name="MobileOptimized" content="320"/>
+    <meta name="viewport" content="width=device-width, target-densitydpi=160dpi, initial-scale=1.0, maximum-scale=1, user-scalable=no, minimal-ui"/>
+    <meta name="format-detection" content="telephone=no"/>
 
-document.getElementById('q').addEventListener('keypress', e=>{
-  if(e.key==='Enter') doSearch();
-});
+    <meta property="og:title" content="2048"/>
+    <meta property="og:site_name" content="2048"/>
+    <meta property="og:description" content="Join the numbers and get to the 2048 tile! Careful: this game is extremely addictive!"/>
+    <meta property="og:image" content="http://gabrielecirulli.github.io/2048/meta/og_image.png"/>
+
+    <meta name="twitter:card" content="app"/>
+    <meta name="twitter:site" content="@gabrielecirulli"/>
+    <meta name="twitter:title" content="2048"/>
+    <meta name="twitter:description" content="Join the numbers and get to the 2048 tile! Careful: this game is extremely addictive!"/>
+
+    <meta name="twitter:image" content="http://gabrielecirulli.github.io/2048/meta/og_image.png"/>
+    <meta name="twitter:url" content="http://gabrielecirulli.github.io/2048/"/>
+    <meta name="twitter:app:country" content="US"/>
+    <meta name="twitter:app:name:iphone" content="2048"/>
+    <meta name="twitter:app:id:iphone" content="868076805"/>
+    <meta name="twitter:app:url:iphone" content="https://itunes.apple.com/us/app/2048-by-gabriele-cirulli/id868076805"/>
+    <meta name="twitter:app:name:ipad" content="2048"/>
+    <meta name="twitter:app:id:ipad" content="868076805"/>
+    <meta name="twitter:app:url:ipad" content="https://itunes.apple.com/us/app/2048-by-gabriele-cirulli/id868076805"/>
+    <meta name="twitter:app:name:googleplay" content="2048"/>
+    <meta name="twitter:app:id:googleplay" content="com.gabrielecirulli.app2048"/>
+    <meta name="twitter:app:url:googleplay" content="https://play.google.com/store/apps/details?id=com.gabrielecirulli.app2048"/>
+    <script async="" src="../pagead2.googlesyndication.com/pagead/js/f3a54.txt"></script>
+    <script>
+      (adsbygoogle = window.adsbygoogle || []).push({
+        google_ad_client: "ca-pub-2670526606338388",
+        enable_page_level_ads: true,
+      });
+    </script>
+  <link rel='canonical' href='index.html' />
+<script type='text/javascript'>
+var ezoTemplate = 'orig_site';
+var ezouid = '1';
+var ezoFormfactor = '1';
+</script><script data-ezscrex="false" type='text/javascript'>
+var soc_app_id = '0';
+var did = 218709;
+var ezdomain = 'play2048.co';
+var ezoicSearchable = 1;
 </script>
+<script data-ezscrex="false" type="text/javascript" data-cfasync="false">var _ezaq = window._ezaq = Object.assign({}, typeof window._ezaq !== "undefined" ? window._ezaq : {}, {"ab_test_id":"mod52-c","ad_cache_level":0,"ad_lazyload_version":0,"ad_load_version":0,"city":"","country":"PK","days_since_last_visit":-1,"domain_id":218709,"domain_test_group":20230802,"engaged_time_visit":0,"ezcache_level":2,"ezcache_skip_code":0,"form_factor_id":1,"framework_id":1,"has_bad_image":0,"has_bad_words":0,"is_embed":false,"is_return_visitor":false,"is_sitespeed":0,"last_page_load":"","last_pageview_id":"","lt_cache_level":0,"metro_code":0,"page_ad_positions":"","page_view_count":0,"page_view_id":"1c59d005-4d7e-45c4-5a26-6cf4573c80b1","position_selection_id":0,"postal_code":"","pv_event_count":0,"response_size_orig":11558,"response_time_orig":1,"serverid":"i-0b0181dd7f444246e","state":"PB","t_epoch":1704707870,"template_id":5,"time_on_site_visit":0,"url":"https://play2048.co/","visit_uuid":"570d78d0-fc8d-48f3-6d59-cc36f71a247d","weather_precipitation":0,"weather_summary":"","weather_temperature":0,"word_count":133,"worst_bad_word_level":0});var _ezExtraQueries = "&ez_orig=1";</script>
+<script data-ezscrex='false' data-pagespeed-no-defer data-cfasync='false'>function create_ezolpl() {
+	var d = new Date();
+	d.setTime(d.getTime() + 365 * 24 * 60 * 60 * 1000);
+	var expires = "expires=" + d.toUTCString();
+	__ez.ck.setByCat(
+	  "ezux_lpl_218709",
+	  new Date().getTime() +
+		"|" +
+		_ezaq.page_view_id +
+		"|" +
+		_ezaq.is_return_visitor +
+		"; " +
+		expires,
+	  "understand_audiences",
+	  false
+	);
+  }
+  function attach_ezolpl() {
+	if (document.readyState === "complete") {
+	  create_ezolpl();
+	  return;
+	}
+	window.addEventListener("load", create_ezolpl);
+  }  
 
-</body>
+__ez.queue.addFunc("attach_ezolpl", "attach_ezolpl", null, false, ['/detroitchicago/boise.js'], true, false, false, false);
+</script></head>
+
+  <body>
+    <div class="container">
+      <div class="heading">
+        <h1 class="title">2048</h1>
+        <div class="scores-container">
+          <div class="score-container">0</div>
+          <div class="best-container">0</div>
+        </div>
+      </div>
+
+      <div class="above-game">
+        <p class="game-intro">
+          Join the tiles, get to <strong>2048!</strong> <br/>
+          <a href="" class="">How to play →</a>
+        </p>
+        <a class="restart-button">New Game</a>
+      </div>
+
+      <div class="game-container">
+        <div class="game-message">
+          <p></p>
+          <div class="lower">
+            <a class="keep-playing-button">Keep going</a>
+            <a class="retry-button">Try again</a>
+          </div>
+        </div>
+
+        <div class="grid-container">
+          <div class="grid-row">
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+          </div>
+          <div class="grid-row">
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+          </div>
+          <div class="grid-row">
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+          </div>
+          <div class="grid-row">
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+          </div>
+        </div>
+
+        <div class="tile-container"></div>
+      </div>
+
+      <div class="under-board-container">
+        <ins class="adsbygoogle" data-ad-client="ca-pub-2670526606338388" data-ad-slot="3711201455" data-ad-format="auto" data-full-width-responsive="false"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+
+        <!-- Ezoic - incontent_1 141 v3 - mid_content -->
+        <div id="ezoic-pub-ad-placeholder-147"></div>
+        <!-- End Ezoic - incontent_1 141 v3 - mid_content -->
+
+   
+
+      <hr/>
+
+    
+      </p><span class="ezoic-autoinsert-video ezoic-under_first_paragraph"></span><!-- ezoic_video_placeholder-under_first_paragraph-426x240-999998-clearholder --><!-- ezoic_video_placeholder-under_first_paragraph-426x240-999998-nonexxxclearxxxblock --><!-- ezoic_video_placeholder-under_first_paragraph-384x216-999998-clearholder --><!-- ezoic_video_placeholder-under_first_paragraph-384x216-999998-nonexxxclearxxxblock -->
+     
+
+
+
+    <div class="sidebar sidebar-right">
+      <!-- Ezoic - sidebar_floating_right - sidebar_floating_1 -->
+      <div id="ezoic-pub-ad-placeholder-138">
+        <ins class="adsbygoogle" style="display: inline-block; width: 160px; height: 600px" data-ad-client="ca-pub-2670526606338388" data-ad-slot="2901539552"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+      <!-- End Ezoic - sidebar_floating_right - sidebar_floating_1 -->
+    </div>
+
+    <div class="sidebar sidebar-left">
+      <!-- Ezoic - sidebar_floating_left - sidebar_floating_1 -->
+      <div id="ezoic-pub-ad-placeholder-145"></div>
+      <!-- End Ezoic - sidebar_floating_left - sidebar_floating_1 -->
+    </div>
+
+    
+
+    <script src="dist/index.js"></script>
+  
+
+<script>__ez.queue.addFile('tardisrocinante/vitals.js', 'tardisrocinante/vitalsd3e9.js', false, ['/parsonsmaize/mulvane.js'], true, false, true, false);</script>
+<script>var _audins_dom="play2048_co",_audins_did=218709;__ez.queue.addDelayFunc("audins.js","__ez.script.add", "../go.ezodn.com/detroitchicago/audins9087.js");</script><noscript><div style="display:none;"><img src="../pixel.quantserve.com/pixel/p-31iz6hfFutd161236.gif" border="0" height="1" width="1" alt="Quantcast"/></div></noscript>
+<script>__ez.queue.addFile('beardeddragon/drake.js', 'beardeddragon/drake2fd2.js', false, [], true, false, true, false);</script>
+<script type="text/javascript" style='display:none;'>var __ez_dims = (function() {
+		var setCookie = function( name, content, expiry ) {
+			return document.cookie = name+'='+content+((expiry)?';expires='+(new Date(Math.floor(new Date().getTime()+expiry*1000)).toUTCString()):'')+';path=/';
+		};
+		var ffid = 1;
+		var oh = window.screen.height;
+		var ow = window.screen.width;
+		var h = ffid === 1 ? oh : (oh > ow) ? oh : ow;
+		var w = ffid === 1 ? ow : (oh > ow) ? ow : oh;
+		var uh = window.innerHeight || document.documentElement.clientHeight || document.getElementsByTagName('body')[0].clientHeight;
+		var uw = window.innerWidth || document.documentElement.clientWidth || document.getElementsByTagName('body')[0].clientWidth;
+	
+		var setAllCookies = function() {
+			setCookie('ezds', encodeURIComponent('ffid='+ffid+',w='+w+',h='+h), (31536e3*7));
+			setCookie('ezohw', encodeURIComponent('w='+uw+',h='+uh), (31536e3*7));    
+		};
+	
+		if (window.ezTcfConsent && window.ezTcfConsent.loaded) {
+			if (window.ezTcfConsent.understand_audiences) { 
+				setAllCookies();
+			}
+		} else if (typeof getEzConsentData === "function") {
+			getEzConsentData().then(function (ezTcfConsent) {
+				if (ezTcfConsent && ezTcfConsent.loaded) {
+					if (ezTcfConsent.understand_audiences) { 
+						setAllCookies();
+					}
+				} else {
+					console.error("cannot get ez consent data");
+					setAllCookies();
+				}
+			});
+		} else {
+			console.error("getEzConsentData is not a function");
+			setAllCookies();
+		}
+	
+	})();</script>
+<script type='text/javascript' style='display:none;' async>__ez.queue.addFile('parsonsmaize/chanute.js', 'parsonsmaize/chanuteb5e2.js', true, ['/parsonsmaize/mulvane.js'], true, false, false, false);</script>
+<script type='text/javascript' style='display:none;' async>__ez.queue.addFile('porpoiseant/jellyfish.js', 'porpoiseant/jellyfish3077.js', false, [], true, false, false, false);</script><script data-cfasync="false">function _emitEzConsentEvent(){var customEvent=new CustomEvent("ezConsentEvent",{detail:{ezTcfConsent:window.ezTcfConsent},bubbles:true,cancelable:true,});document.dispatchEvent(customEvent);}
+(function(window,document){function _setAllEzConsentTrue(){window.ezTcfConsent.loaded=true;window.ezTcfConsent.store_info=true;window.ezTcfConsent.develop_and_improve_services=true;window.ezTcfConsent.measure_ad_performance=true;window.ezTcfConsent.measure_content_performance=true;window.ezTcfConsent.select_basic_ads=true;window.ezTcfConsent.create_ad_profile=true;window.ezTcfConsent.select_personalized_ads=true;window.ezTcfConsent.create_content_profile=true;window.ezTcfConsent.select_personalized_content=true;window.ezTcfConsent.understand_audiences=true;window.ezTcfConsent.use_limited_data_to_select_content=true;window.ezTcfConsent.select_personalized_content=true;}
+function _clearEzConsentCookie(){document.cookie="ezCMPCookieConsent=tcf2;Domain=.play2048.co;Path=/;expires=Thu, 01 Jan 1970 00:00:00 GMT";}
+_clearEzConsentCookie();if(typeof window.__tcfapi!=="undefined"){window.ezgconsent=false;var amazonHasRun=false;function _ezAllowed(tcdata,purpose){return(tcdata.purpose.consents[purpose]||tcdata.purpose.legitimateInterests[purpose]);}
+function _reloadAds(){if(typeof window.ezorefgsl==="function"&&typeof window.ezslots==="object"){if(typeof __ezapsFetchBids=="function"&&amazonHasRun===false){ezapsFetchBids(__ezaps);if(typeof __ezapsVideo!="undefined"){ezapsFetchBids(__ezapsVideo,"video");}
+amazonHasRun=true;}
+var slots=[];for(var i=0;i<window.ezslots.length;i++){if(window[window.ezslots[i]]&&typeof window[window.ezslots[i]]==="object"){slots.push(window[window.ezslots[i]]);}else{setTimeout(_reloadAds,100);return false;}}
+for(var i=0;i<slots.length;i++){window.ezorefgsl(slots[i]);}}else if(!window.ezadtimeoutset){window.ezadtimeoutset=true;setTimeout(_reloadAds,100);}}
+function _handleConsentDecision(tcdata){window.ezTcfConsent.loaded=true;if(!tcdata.vendor.consents["347"]&&!tcdata.vendor.legitimateInterests["347"]){window._emitEzConsentEvent();return;}
+window.ezTcfConsent.store_info=_ezAllowed(tcdata,"1");window.ezTcfConsent.develop_and_improve_services=_ezAllowed(tcdata,"10");window.ezTcfConsent.measure_content_performance=_ezAllowed(tcdata,"8");window.ezTcfConsent.select_basic_ads=_ezAllowed(tcdata,"2");window.ezTcfConsent.create_ad_profile=_ezAllowed(tcdata,"3");window.ezTcfConsent.select_personalized_ads=_ezAllowed(tcdata,"4");window.ezTcfConsent.create_content_profile=_ezAllowed(tcdata,"5");window.ezTcfConsent.measure_ad_performance=_ezAllowed(tcdata,"7");window.ezTcfConsent.use_limited_data_to_select_content=_ezAllowed(tcdata,"11");window.ezTcfConsent.select_personalized_content=_ezAllowed(tcdata,"6");window.ezTcfConsent.understand_audiences=_ezAllowed(tcdata,"9");window._emitEzConsentEvent();}
+__tcfapi("addEventListener",2,function(tcdata,success){if(!success||!tcdata){window._emitEzConsentEvent();return;}
+if(!tcdata.gdprApplies){_setAllEzConsentTrue();window._emitEzConsentEvent();return;}
+if(tcdata.eventStatus==="useractioncomplete"||tcdata.eventStatus==="tcloaded"){_handleConsentDecision(tcdata);if(tcdata.purpose.consents["1"]===true&&tcdata.vendor.consents["755"]!==false){window.ezgconsent=true;(adsbygoogle=window.adsbygoogle||[]).pauseAdRequests=0;_reloadAds();}else{_reloadAds();}
+if(window.__ezconsent){__ezconsent.setEzoicConsentSettings(ezConsentCategories);}
+__tcfapi("removeEventListener",2,function(success){return null;},tcdata.listenerId);if(!(tcdata.purpose.consents["1"]===true&&_ezAllowed(tcdata,"2")&&_ezAllowed(tcdata,"3")&&_ezAllowed(tcdata,"4"))){if(typeof __ez=="object"&&typeof __ez.bit=="object"&&typeof window["_ezaq"]=="object"&&typeof window["_ezaq"]["page_view_id"]=="string"){__ez.bit.AddAndFire(window["_ezaq"]["page_view_id"],[new __ezDotData("non_personalized_ads",true),]);}}}});}else{_setAllEzConsentTrue();window._emitEzConsentEvent();}})(window,document);</script></body>
+<!-- Mirrored from play2048.co/ by HTTrack Website Copier/3.x [XR&CO'2017], Mon, 08 Jan 2024 09:59:26 GMT -->
 </html>
